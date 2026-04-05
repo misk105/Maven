@@ -4,7 +4,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
 
 public class SauceDemoTest {
-
+	private final String url = "https://www.saucedemo.com";
     @Test
     public void openBrowser() {
 
@@ -14,7 +14,7 @@ public class SauceDemoTest {
         driver.manage().window().maximize();
 
         // Navigate to the URL
-        driver.get("https://www.saucedemo.com");
+        driver.get(url);
 
         // Print the page title
         String title = driver.getTitle();
